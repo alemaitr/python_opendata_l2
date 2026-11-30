@@ -69,7 +69,6 @@ def vainqueurs(durees_totales):
             temps_min = temps
     return equipes[equipe_vainqueur_id]
 
-os.chdir("TD10/donnees")
 
 etapes = get_etapes("rennes2express.json")
 pprint(etapes)
